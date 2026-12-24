@@ -6,71 +6,76 @@
     <title>Odyssémetoden™ | Britt Karin Delsbekk</title>
     <meta name="description" content="En kreativ og faglig forankret metode for refleksjon, utforskning og nye muligheter."/>
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="forside.css">
     <script src="script.js" defer></script>
   </head>
   <body>
     <main id="start" class="home-site">
-      <header class="site-header">
-        <div class="header-inner home-header">
-          <a class="home-brand" href="#start">ODYSSÉMETODEN<sup>™</sup></a>
+      <header class="masthead">
+        <div class="masthead-inner">
+          <a class="wordmark" href="#start">Odyssémetoden<sup>™</sup></a>
           <button class="menu-toggle" aria-label="Åpne meny" aria-expanded="false">
             <svg xmlns="http://www.w3.org/2000/svg" width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu" aria-hidden="true"><path d="M4 5h16"></path><path d="M4 12h16"></path><path d="M4 19h16"></path>
             </svg>
           </button>
           <nav class="home-nav" aria-label="Hovedmeny">
-            <a href="#om-meg">Om meg</a>
+            <a href="#tilbud">Kurs og veiledning</a>
             <a href="#metoden">Metoden</a>
-            <a href="studio.html">Studio</a>
-            <a href="#private">Privat</a>
-            <a href="#digitalt">Digital</a>
-            <a href="#foredrag">Foredrag</a>
-            <a class="home-contact-link" href="#kontakt">Kontakt</a>
+            <a href="aksjonstavla.html">Aksjonstavla™</a>
+            <a href="#om-meg">Om meg</a>
+            <a href="foredrag.html">Foredrag</a>
+            <a class="cta" href="#kontakt">Ta kontakt</a>
           </nav>
         </div>
       </header>
-      <section class="hero home-hero">
-        <div class="hero-ribbon" aria-hidden="true">
-        </div>
-        <div class="hero-content">
-          <div class="eyebrow"><span class="rule"></span> EN KREATIV OG FAGLIG FORANKRET METODE
-          </div>
-          <h1>Design et liv som<br/>gir mening for <em>deg.</em>
-          </h1>
-          <p class="hero-copy">En kreativ metode for refleksjon, utforskning og nye muligheter.
-          </p>
-          <div class="hero-actions">
-            <a class="primary" href="#metoden">Utforsk metoden</a>
+      <section class="welcome">
+        <div class="welcome-text">
+          <p class="label">En kreativ og faglig forankret metode</p>
+          <h1>Design et liv som<br>gir mening for <em>deg.</em></h1>
+          <p>En kreativ metode for refleksjon, utforskning og nye muligheter.</p>
+          <div class="intro-links">
+            <a class="cta" href="#tilbud">Se kurs og priser ↓</a>
+            <a href="#metoden">Utforsk metoden</a>
           </div>
         </div>
-        <div class="hero-portrait">
-          <img src="IMG_1364.jpg" alt="Britt Karin Delsbekk"/>
-        </div>
+        <figure>
+          <img src="IMG_1364.jpg" alt="Britt Karin Delsbekk">
+          <figcaption><em>Britt Karin Delsbekk</em>Lektor og grunnlegger av Odyssémetoden™</figcaption>
+        </figure>
       </section>
-      <section id="tilbud" class="home-offers section-wrap" aria-labelledby="offers-title">
-        <div class="home-section-title"><span class="rule"></span>
-          <h2 id="offers-title">Nye muligheter begynner med <em>deg</em>
-          </h2><span class="rule"></span>
+      <section id="tilbud" aria-labelledby="offers-title">
+        <p class="label">Velg det som passer deg</p>
+        <h2 id="offers-title">Nye muligheter begynner med <em>deg</em></h2>
+        <div class="courses">
+          <article>
+            <p class="label">Individuell veiledning</p>
+            <h3><a href="privat.html">Odyssémetoden Privat<sup>™</sup></a></h3>
+            <p>Et rom kun for deg</p>
+            <p>Kanskje står du ved et veiskille i livet. Eller kanskje har du en drøm som du ennå ikke har gitt tilstrekkelig plass. I to individuelle samtaler utforsker vi mulighetene dine. Mellom samtalene arbeider du med <a class="email" href="aksjonstavla.html">Aksjonstavla™</a>.</p>
+            <p class="terms"><strong>3 990 kr for hele forløpet</strong><br>Oppstart etter avtale</p>
+            <a class="cta" href="privat.html" aria-label="Les mer om Privat">Les mer</a>
+            <a class="cta outline" href="mailto:post@odyssemetoden.no?subject=Privat%20-%20uforpliktende%20samtale">Be om en uforpliktende samtale</a>
+          </article>
+          <article>
+            <p class="label">En kreativ møteplass</p>
+            <h3><a href="studio.html">Odyssémetoden Studio<sup>™</sup></a></h3>
+            <p>En kreativ og inspirerende opplevelse i eksklusive omgivelser.</p>
+            <p>På Grand Hotel i Oslo samles vi i en liten gruppe på inntil åtte deltakere. Over Afternoon Tea utforsker vi egne ønsker, muligheter og veivalg gjennom kreative øvelser og samtaler. Du velger naturligvis selv hvor mye du ønsker å dele.</p>
+            <p class="terms"><strong>2 490 kr per deltaker</strong><br>Ny dato annonseres snart.</p>
+            <a class="cta" href="studio.html" aria-label="Les mer om Studio">Les mer</a>
+            <a class="cta outline" href="mailto:post@odyssemetoden.no?subject=Gi%20meg%20beskjed%20om%20neste%20Studio">Få beskjed om neste Studio</a>
+          </article>
+          <article>
+            <p class="label">Nettkurs · To livesamlinger</p>
+            <h3><a href="digital.html">Odyssémetoden Digital<sup>™</sup></a></h3>
+            <p>Personlig utvikling – uansett hvor du befinner deg.</p>
+            <p>Jeg veileder deg på to direktesendte samlinger. Her får du anledning til å stille spørsmål og dele refleksjoner med de andre deltakerne.</p>
+            <p class="terms"><strong>890 kr for kurset</strong><br>Oppstart annonseres snart</p>
+            <a class="cta" href="digital.html" aria-label="Les mer om Digital">Les mer</a>
+            <a class="cta outline" href="mailto:post@odyssemetoden.no?subject=Gi%20meg%20beskjed%20om%20digital%20kursstart">Få beskjed om kursstart</a>
+          </article>
         </div>
-        <div class="offer-grid">
-          <a class="offer studio-offer" href="studio.html"><span>Odyssémetoden Studio<sup>™</sup></span><small>En kreativ møteplass</small></a>
-          <a class="offer private-offer" href="#private"><span>Odyssémetoden Privat<sup>™</sup></span><small>Individuell veiledning</small></a>
-          <a class="offer lecture-offer" href="#digitalt"><span>Odyssémetoden Digital<sup>™</sup></span><small>Via en digital plattform</small></a>
-        </div>
-      </section>
-      <section id="om-meg" class="home-about section-wrap">
-        <div class="eyebrow"><span class="rule"></span> OM MEG
-        </div>
-        <h2>Britt Karin Delsbekk
-        </h2>
-        <p><strong>Jeg er opptatt av menneskers mulighet til å forme sitt eget liv.</strong></p>
-        <p>Mitt navn er Britt Karin Delsbekk, og jeg er grunnleggeren av Odyssémetoden™.</p>
-        <p>Jeg er utdannet lektor med hovedfag i visuell kommunikasjon fra Kunst- og håndverkshøgskolen i Oslo og har videreutdanning i spesialpedagogikk. Gjennom mange år som pedagog har jeg arbeidet med kreative prosesser, læring, utvikling og menneskers evne til å oppdage nye muligheter.</p>
-        <p>Jeg har alltid vært fascinert av hvordan vi mennesker tenker, lærer, skaper og utvikler oss. Hva er det som gjør at vi våger å velge en ny retning? Hvorfor blir noen drømmer realisert, mens andre forblir tanker vi bærer med oss gjennom livet?</p>
-        <p>Min interesse for pedagogikk, psykologi, nevrovitenskap, intuisjon og kreativitet har vært en viktig drivkraft i utviklingen av Odyssémetoden™.</p>
-        <p>Jeg tror på verdien av å stoppe opp. Av å gi seg selv tid og rom til å reflektere, stille nye spørsmål og utforske muligheter man kanskje ennå ikke har fått øye på.</p>
-        <p>Med Odyssémetoden™ ønsker jeg å skape et rom hvor du kan tenke større, bli bedre kjent med deg selv og ta mer bevisste valg for fremtiden.</p>
-        <p>For jeg tror at vi gjennom hele livet har muligheten til å skape noe nytt.</p>
-        <p><span class="signature">Britt Karin Delsbekk</span>Grunnlegger av Odyssémetoden™</p>
+        <p class="mail-note">Den nederste knappen i hvert tilbud åpner en e-post du kan redigere før du sender. Du kan også skrive direkte til <a href="mailto:post@odyssemetoden.no">post@odyssemetoden.no</a>. <a href="personvern.html">Les personvernerklæringen</a>.</p>
       </section>
       <section id="metoden" class="home-about section-wrap">
         <div class="eyebrow"><span class="rule"></span> METODEN</div>
@@ -78,9 +83,15 @@
         <p><strong>Hva om livet rommer flere muligheter enn du hittil har forestilt deg?</strong></p>
         <p>Gjennom livet tar vi utallige valg. Noen er bevisste, andre formes av omstendigheter, forventninger og tilfeldigheter. Med tiden kan det være lett å miste kontakten med egne drømmer, ambisjoner og ønsker for fremtiden.</p>
         <p><em>Men når tok du deg sist tid til å utforske hva du egentlig ønsker deg av livet?</em></p>
-        <p>Odyssémetoden™ er en kreativ og prosessorientert metode for personlig utvikling og livsdesign, utviklet av Britt Karin Delsbekk.</p>
-        <p>Metoden kombinerer pedagogikk, kreative prosesser, refleksjon og visualisering, og inviterer deg til å utforske nye perspektiver på eget liv og egen fremtid.</p>
-        <p>Her er det rom for både analytisk tenkning, kreativitet og intuisjon.</p>
+        <p>Jeg har utviklet Odyssémetoden™ som en kreativ og prosessorientert metode for personlig utvikling og livsdesign.</p>
+        <p>Metoden kombinerer kreative prosesser, refleksjon og visualisering og inviterer deg til å utforske nye perspektiver på eget liv og egen fremtid.</p>
+        <p>Her er det rom for både intuisjon, analytisk og kreativ tenkning.</p>
+        <section id="aksjonstavla" aria-labelledby="tavle-title">
+          <h2 id="tavle-title">Aksjonstavla<sup>™</sup></h2>
+          <p><em>Fra innsikt til handling</em></p>
+          <p>Aksjonstavla™ er min egen variant av et vision board. Jeg har utviklet den for å hjelpe deg med å se sammenhengen mellom det du drømmer om, og det du vil prioritere i hverdagen.</p>
+          <a class="cta" href="aksjonstavla.html">Les mer om Aksjonstavla™</a>
+        </section>
         <details>
           <summary>En reise i muligheter</summary>
           <p>Ordet odyssé har sitt opphav i Homers fortelling om Odyssevs og hans lange og begivenhetsrike reise hjem til Ithaka.</p>
@@ -96,15 +107,9 @@
           <p>Kanskje vil du oppdage at noe du lenge har drømt om, er nærmere enn du tror. Kanskje vil du få øye på muligheter du ennå ikke har forestilt deg.</p>
         </details>
         <details>
-          <summary>Fra innsikt til handling</summary>
-          <p>En viktig del av Odyssémetoden™ handler om å omsette innsikt til handling.</p>
-          <p>Gjennom arbeidet med din personlige digitale aksjonstavle gir du fremtidsønskene dine et visuelt uttrykk og skaper et verktøy som kan støtte deg i dine valg og prioriteringer i hverdagen.</p>
-          <p>Aksjonstavlen blir en visuell påminnelse om det du ønsker å bevege deg mot.</p>
-        </details>
-        <details>
           <summary>Faglig forankring</summary>
           <p>Odyssémetoden™ er utviklet i skjæringspunktet mellom pedagogikk, visuell kommunikasjon, kreative designprosesser og livsdesign. Metoden henter blant annet inspirasjon fra Lev Vygotskys sosiokulturelle læringsteori.</p>
-          <p>Med utgangspunkt i sin akademiske bakgrunn og mangeårige erfaring som pedagog har Britt Karin Delsbekk utviklet en metode som forener struktur og kreativ frihet, refleksjon og handling, kunnskap og intuisjon.</p>
+          <p>Da jeg utviklet Odyssémetoden™, tok jeg utgangspunkt i utdanningen min og mange års erfaring som pedagog. I metoden forener jeg struktur og kreativ frihet, refleksjon og handling, kunnskap og intuisjon.</p>
           <p>Metoden er tilpasset både individuelt arbeid, personlig veiledning og læring i fellesskap.</p>
         </details>
         <details>
@@ -121,103 +126,23 @@
           <p>Du trenger ikke å stå i en livskrise eller ønske store forandringer. Kanskje er du allerede tilfreds med livet du lever, men nysgjerrig på hva mer det kan romme.</p>
         </details>
       </section>
-      <section id="private" class="home-private section-wrap service">
-        <div class="service-content">
-          <div class="eyebrow"><span class="rule"></span> 1:1-VEILEDNING</div>
-          <h2>Odyssémetoden Privat™</h2>
-          <p class="private-tagline">Et rom kun for deg</p>
-          <p>Kanskje står du ved et veiskille i livet. Kanskje kjenner du på en lengsel etter forandring, uten helt å vite hva denne forandringen skal innebære. Eller kanskje har du en drøm som du ennå ikke har gitt tilstrekkelig plass.</p>
-          <p>Odyssémetoden Privat™ er et individuelt veiledningsforløp for deg som ønsker å utforske egne muligheter i en fortrolig og personlig ramme.</p>
-          <p>Her er det din historie, dine ønsker, dine ressurser og din fremtid som står i sentrum.</p>
-          <p>Gjennom refleksjon, dialog og kreative, prosessorienterte øvelser utforsker vi sammen hvilke muligheter som kan ligge foran deg. Jeg utfordrer etablerte tankemønstre, stiller spørsmål du kanskje ikke har stilt deg selv tidligere, og hjelper deg med å få øye på muligheter du ennå ikke har sett.</p>
-          <p>Med min faglige bakgrunn innen pedagogikk, spesialpedagogikk og visuell kommunikasjon tilrettelegger jeg prosessen med utgangspunkt i deg og din livssituasjon.</p>
-          <h3>Fra refleksjon til handling</h3>
-          <p>Veiledningsforløpet består av to individuelle samtaler, med tid til refleksjon og kreativt arbeid mellom møtene.</p>
-          <h3>Første samtale – 90 minutter</h3>
-          <p>Vi tar utgangspunkt i hvor du befinner deg i livet i dag. Gjennom Odyssémetodens kreative og utforskende tilnærming arbeider vi med å åpne opp for nye perspektiver, tydeliggjøre hva som er viktig for deg, og utforske mulige veier videre.</p>
-          <p>Vi påbegynner også arbeidet med din personlige, digitale aksjonstavle.</p>
-          <h3>Din personlige aksjonstavle</h3>
-          <p>I tiden mellom samtalene arbeider du videre med aksjonstavlen. Gjennom bilder, ord og visuelle uttrykk gir du form til det du ønsker å realisere i eget liv.</p>
-          <p>Aksjonstavlen er et visuelt og handlingsorientert verktøy som knytter sammen ønsker, intensjoner og konkrete handlinger. Den blir din personlige påminnelse om hva du ønsker å prioritere og bevege deg mot i tiden fremover.</p>
-          <h3>Oppfølgingssamtale – 45 minutter</h3>
-          <p>Vi møtes igjen for å reflektere over det som har blitt tydeligere for deg siden sist.</p>
-          <p>Med utgangspunkt i aksjonstavlen din ser vi nærmere på hvordan du kan omsette innsikten til konkrete, realistiske handlinger i hverdagen.</p>
-          <h3>Dette tar du med deg videre</h3>
-          <ul>
-            <li>Større klarhet i hva du ønsker for fremtiden.</li>
-            <li>Nye perspektiver på egne muligheter og ressurser.</li>
-            <li>En personlig, digital aksjonstavle.</li>
-            <li>En tydeligere retning og konkrete steg videre.</li>
-            <li>Erfaring med en kreativ metode du kan vende tilbake til i ulike faser av livet.</li>
-          </ul>
-          <p>Du trenger ikke å vite hvor du skal, for å begynne å utforske hvor du kan gå.</p>
-          <dl class="private-details">
-            <div><dt>Forløp</dt><dd>To individuelle samtaler på 90 og 45 minutter</dd></div>
-            <div><dt>Inkludert</dt><dd>Personlig veiledning og digital aksjonstavle</dd></div>
-            <div><dt>Oppstart</dt><dd>Etter avtale</dd></div>
-            <div><dt>Hvor</dt><dd>Drammen eller digitalt</dd></div>
-            <div><dt>Pris</dt><dd>Kr 3 990 for hele forløpet</dd></div>
-          </dl>
-          <p>Er du nysgjerrig på om Odyssémetoden Privat™ passer for deg? Jeg inviterer deg gjerne til en uforpliktende samtale.</p>
-          <div class="actions">
-            <a class="primary" href="mailto:post@odyssemetoden.no?subject=Odyss%C3%A9metoden%20Privat">Ta kontakt</a>
-          </div>
+      <section id="om-meg" class="home-about section-wrap">
+        <div class="eyebrow"><span class="rule"></span> OM MEG
         </div>
-      </section>
-      <section id="digitalt" class="home-about section-wrap service">
-        <div class="service-content">
-          <div class="eyebrow"><span class="rule"></span> DIGITALT KURS</div>
-          <h2>Odyssémetoden Digital™</h2>
-          <p class="private-tagline">Personlig utvikling – uansett hvor du befinner deg.</p>
-          <p>Når tok du deg sist tid til å utforske hva du egentlig ønsker deg av livet fremover?</p>
-          <p>I en hverdag fylt med gjøremål, forpliktelser og forventninger kan det være lett å miste kontakten med egne ønsker, drømmer og ambisjoner.</p>
-          <p>Odyssémetoden Digital™ er et digitalt kurs som kombinerer direktesendte samlinger med meg og selvstendig arbeid i eget tempo.</p>
-          <p>Gjennom faglig formidling, refleksjon og kreative øvelser leder jeg deg gjennom en prosess som inviterer til nytenkning, selvinnsikt og bevisste valg for fremtiden.</p>
-          <h3>Vi møtes digitalt</h3>
-          <p>På de digitale samlingene introduserer jeg deg for Odyssémetoden og veileder deg underveis i prosessen. Her får du anledning til å stille spørsmål, dele refleksjoner og la deg inspirere av andre deltakeres erfaringer og perspektiver.</p>
-          <p>Du velger selv hvor mye du ønsker å dele.</p>
-          <h3>Tid til egen fordypning</h3>
-          <p>Mellom samlingene arbeider du selvstendig med tilrettelagte refleksjonsoppgaver og kreative øvelser.</p>
-          <p>Det er noe verdifullt i å gi en slik prosess tid. Tanker får anledning til å modnes, nye sammenhenger kan bli synlige, og ideer du tidligere har lagt til side, kan få nytt liv.</p>
-          <p>Du trenger ingen forkunnskaper eller kreative ferdigheter for å delta.</p>
-          <h3>Fra refleksjon til handling</h3>
-          <p>Som en del av kurset utarbeider du din egen digitale aksjonstavle. Gjennom bilder, ord og visuelle uttrykk gir du form til det du ønsker å realisere i eget liv.</p>
-          <p>Jeg veileder deg i hvordan du kan bruke aksjonstavlen som et aktivt verktøy for å knytte sammen ønsker, intensjoner og konkrete handlinger i hverdagen.</p>
-          <h3>Dette tar du med deg videre</h3>
-          <ul>
-            <li>Økt bevissthet om egne ønsker, verdier og ressurser.</li>
-            <li>Nye perspektiver på egen fremtid.</li>
-            <li>Inspirasjon fra andre deltakere.</li>
-            <li>En personlig, digital aksjonstavle.</li>
-            <li>En tydeligere retning og konkrete steg videre.</li>
-            <li>En kreativ metode du kan vende tilbake til i ulike faser av livet.</li>
-          </ul>
-          <p>Gi deg selv tid til å utforske det livet du har lyst til å leve.</p>
-          <dl class="private-details">
-            <div><dt>Format</dt><dd>Digitale livesamlinger og selvstudium</dd></div>
-            <div><dt>Kursleder</dt><dd>Britt Karin Delsbekk</dd></div>
-            <div><dt>Inkludert</dt><dd>Undervisning, veiledning, oppgaver og digital aksjonstavle</dd></div>
-            <div><dt>Oppstart</dt><dd>Annonseres snart</dd></div>
-            <div><dt>Pris</dt><dd>Kr 1 490</dd></div>
-          </dl>
-          <div class="actions">
-            <a class="primary" href="mailto:post@odyssemetoden.no?subject=Interesse%20for%20Odyss%C3%A9metoden%20Digital">Meld din interesse</a>
-          </div>
-          <p class="note">Meld din interesse og få informasjon når neste kurs åpner for påmelding. Helt uforpliktende.</p>
-        </div>
-      </section>
-      <section id="foredrag" class="home-about section-wrap service">
-        <div class="service-content">
-          <div class="eyebrow"><span class="rule"></span> FOREDRAG</div>
-          <h2>Hva om det finnes flere muligheter enn du ser i dag?</h2>
-          <p>Vi mennesker har en tendens til å forestille oss fremtiden med utgangspunkt i det vi allerede kjenner. Men hva skjer når vi utfordrer våre egne forestillinger om hva som er mulig?</p>
-          <p>Med utgangspunkt i Odyssémetoden™ inviterer Britt Karin Delsbekk til et inspirerende foredrag om livsvalg, kreativ tenkning og kunsten å se nye muligheter.</p>
-          <p>Gjennom faglige perspektiver, personlige refleksjoner og små tankeeksperimenter inviteres publikum til å betrakte egen fremtid med et nytt blikk.</p>
-          <p>Foredraget kan tilpasses bedrifter, organisasjoner, nettverk, konferanser og private arrangementer.</p>
-          <div class="actions">
-            <a class="primary" href="mailto:post@odyssemetoden.no?subject=Foresp%C3%B8rsel%20om%20foredrag">Send en forespørsel</a>
-          </div>
-        </div>
+        <h2>Britt Karin Delsbekk
+        </h2>
+        <p><strong>Jeg er opptatt av menneskers mulighet til å forme sitt eget liv.</strong></p>
+        <p>Mitt navn er Britt Karin Delsbekk, og jeg er grunnleggeren av Odyssémetoden™.</p>
+        <p>Jeg er lektor med hovedfag i visuell kommunikasjon fra Kunst- og håndverkshøgskolen i Oslo og har videreutdanning i spesialpedagogikk. Gjennom mange år som pedagog har jeg arbeidet med kreative prosesser, læring, utvikling og menneskers evne til å oppdage nye muligheter.</p>
+        <details>
+          <summary class="cta"><span>Les mer</span><span>Vis mindre</span></summary>
+          <p>Jeg har alltid vært fascinert av hvordan vi mennesker tenker, lærer, skaper og utvikler oss. Hva er det som gjør at vi våger å velge en ny retning? Hvorfor blir noen drømmer realisert, mens andre forblir tanker vi bærer med oss gjennom livet?</p>
+          <p>Min interesse for pedagogikk, psykologi, nevrovitenskap, intuisjon og kreativitet har vært en viktig drivkraft i utviklingen av Odyssémetoden™.</p>
+          <p>Jeg tror på verdien av å stoppe opp. Av å gi seg selv tid og rom til å reflektere, stille nye spørsmål og utforske muligheter man kanskje ennå ikke har fått øye på.</p>
+          <p>Med Odyssémetoden™ ønsker jeg å skape et rom hvor du kan tenke større, bli bedre kjent med deg selv og ta mer bevisste valg for fremtiden.</p>
+          <p>For jeg tror at vi gjennom hele livet har muligheten til å skape noe nytt.</p>
+          <p><span class="signature">Britt Karin Delsbekk</span>Grunnlegger av Odyssémetoden™</p>
+        </details>
       </section>
       <section id="kontakt" class="home-private section-wrap service">
         <div class="service-content">
@@ -229,12 +154,14 @@
           <p><span class="signature">Britt Karin Delsbekk</span></p>
           <div class="actions">
             <a class="primary" href="mailto:post@odyssemetoden.no?subject=Odyss%C3%A9metoden">Send meg en e-post</a>
+            <a class="email" href="mailto:post@odyssemetoden.no">post@odyssemetoden.no</a>
           </div>
+          <p class="privacy-note">Les om hvordan jeg behandler personopplysningene dine i <a href="personvern.html">personvernerklæringen</a>.</p>
         </div>
       </section>
       <footer>
         <div class="footer-inner">
-          <span>Odyssémetoden™ · Britt Karin Delsbekk</span>
+          <span>Odyssémetoden™</span>
           <a href="https://www.linkedin.com/in/britt-karin-delsbekk-6a0116341/" aria-label="Britt Karin på LinkedIn" target="_blank" rel="noopener noreferrer">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
               <circle cx="5" cy="5" r="2.2"/><path d="M3 9h4v12H3zm7 0h4v1.6C16 7.5 22 8 22 14v7h-4v-6c0-4-4-4-4 0v6h-4z"/>
@@ -245,6 +172,17 @@
               <rect x="2" y="2" width="20" height="20" rx="6"/><circle cx="12" cy="12" r="5"/><circle cx="18" cy="6" r=".6"/>
             </svg>
           </a>
+        </div>
+        <div class="footer-inner footer-info">
+          <span>Odyssémetoden Britt Karin Delsbekk · Org.nr. 937 888 694<br>© 2026 Alle rettigheter forbeholdt.</span>
+          <a href="personvern.html">Personvernerklæring</a>
+          <details class="ki-info">
+            <summary>KI-erklæring</summary>
+            <p>I arbeidet med nettsiden er kunstig intelligens (KI) brukt som støtte til å skrive kode, tilpasse nettsiden til mobil og PC og utforme enkelte knappetekster og hjelpetekster.</p>
+          </details>
+        </div>
+        <div id="bunnlinje" class="footer-inner design-credit">
+          <p>Nettsiden er utviklet av <a href="mailto:ida.skotnes23@gmail.com"><strong>Ida Seline Skotnes</strong></a></p>
         </div>
       </footer>
     </main>
