@@ -95,7 +95,8 @@
 #om-meg { display: flow-root; }
 #om-meg .about-portrait {
   float: right;
-  width: min(36%, 410px);
+  width: min(34%, 320px);
+  height: auto;
   aspect-ratio: 1;
   object-fit: cover;
   object-position: center 6%;
@@ -104,8 +105,8 @@
 @media (max-width: 700px) {
   #om-meg .about-portrait {
     float: none;
-    width: 100%;
+    width: min(100%, 360px);
     aspect-ratio: 6 / 5;
-    margin: 0 0 24px;
+    margin: 0 auto 24px;
   }
 }
