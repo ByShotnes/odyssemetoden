@@ -91,3 +91,21 @@
 .home-site:has(> [data-menu-page]:target) > section:not(:target) {
   display: none;
 }
+
+#om-meg { display: flow-root; }
+#om-meg .about-portrait {
+  float: right;
+  width: min(36%, 410px);
+  aspect-ratio: 1;
+  object-fit: cover;
+  object-position: center 6%;
+  margin: 0 0 20px 5%;
+}
+@media (max-width: 700px) {
+  #om-meg .about-portrait {
+    float: none;
+    width: 100%;
+    aspect-ratio: 6 / 5;
+    margin: 0 0 24px;
+  }
+}
