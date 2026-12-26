@@ -43,6 +43,7 @@
   background: linear-gradient(transparent,rgba(17,4,8,.78));
 }
 .welcome figcaption em { display: block; font: italic 23px/1.4 var(--serif); }
+.welcome figcaption sup { font-size: .60em; top: -.58em; }
 #tilbud, .home-site .section-wrap, .home-site .footer-inner {
   max-width: none;
   padding-inline: 8%;
@@ -92,7 +93,7 @@
   display: none;
 }
 
-#om-meg { display: flow-root; }
+:where(#om-meg) { display: flow-root; }
 #om-meg .about-portrait {
   float: right;
   width: min(34%, 320px);
